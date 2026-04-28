@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Native signing & secrets
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Android (uncomment if you do not commit `android/` from prebuild)
+# android/.gradle/
+# android/app/build/
+# android/build/
+# android/local.properties
+
+# iOS (uncomment if you do not commit `ios/` from prebuild)
+# ios/Pods/
+# ios/build/
+# *.xcworkspace/xcuserdata/
+
+# Metro / bundler
+.metro-health-check*
+
+# Logs
+npm-debug.*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Testing & coverage
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment (keep examples; ignore secrets)
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store
+
+# IDE (optional — remove if your team commits these)
+.idea/
+*.swp
+*.swo
